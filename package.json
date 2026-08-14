@@ -1,0 +1,20 @@
+{
+  "name": "dumbot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "concurrently -n ts,srv -c green,blue \"tsc -p tsconfig.json -w\" \"serve . -l 5173\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.178.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.178.0",
+    "concurrently": "^9.1.2",
+    "serve": "^14.2.4",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dumbot — editor 2D + robot tosco</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #16161a; color: #eee; font-family: system-ui, sans-serif; }
+    #stage { width: 100%; height: 100%; display: block; }
+    #status { position: fixed; top: 12px; left: 12px; background: rgba(0,0,0,.6); padding: 6px 10px; border-radius: 8px; font-size: 13px; }
+    body > canvas:last-child { position: fixed; top: 0; left: 0; }
+  </style>
+</head>
+<body>
+  <canvas id="stage"></canvas>
+  <p id="status">click en el piso para guiar al robot</p>
+  <script type="importmap">
+    { "imports": { "three": "./node_modules/three/build/three.module.js" } }
+  </script>
+  <script type="module" src="./dist/main.js"></script>
+</body>
+</html>
